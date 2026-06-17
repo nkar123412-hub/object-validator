@@ -7,6 +7,8 @@
 	"description": "A minimalistic, pluggable object validator",
 	"repository": "https://github.com/amoutonbrady/object-validator.git",
 	"private": false,
+	"homepage": "https://github.com/amoutonbrady/object-validator",
+	"bugs": "https://github.com/amoutonbrady/object-validator/issues",
 	"publishConfig": {
 		"access": "public"
 	},
