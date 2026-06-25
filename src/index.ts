@@ -1,3 +1,4 @@
+export { isNumber } from './validators/isNumber';
 import { didNotPass, keyNotFound } from './errors';
 import { Schema } from './interfaces';
 
